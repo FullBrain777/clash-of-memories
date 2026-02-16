@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clash of Memories – Carte</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="detail" data-type="all">
+  <div class="container">
+    <div class="nav">
+      <div class="brand">
+        <div class="title">Clash of Memories – The Card Game</div>
+        <div class="subtitle">Collection en ligne • ambiance auberge fantasy</div>
+      </div>
+      <div class="menu">
+        <a href="index.html">Accueil</a>
+        <a href="personnages.html">Personnages</a>
+        <a href="magies.html">Magies</a>
+        <a href="pieges.html">Pièges</a>
+      </div>
+    </div>
+
+    <div class="hero">
+      <h1>Détail de la carte</h1>
+      <p>Affichage HD + informations (rarete, type, numéro, texte).</p>
+    </div>
+
+    
+<div id="detail" class="detail">
+  <div>
+    <a href="javascript:history.back()" style="display:inline-block; margin-bottom:10px; color:rgba(255,255,255,.8);">← Retour</a>
+    <div class="card" style="overflow:hidden;">
+      <img id="cardImage" src="" alt="" />
+    </div>
+  </div>
+  <div class="paper">
+    <div id="dRarity" class="badge commune" style="position:static; display:inline-flex; margin-bottom:10px;">
+      <span class="dot"></span><span></span>
+    </div>
+    <h2 id="dName"></h2>
+    <div id="dSub" style="color:var(--muted); font-weight:700; margin-top:-6px; margin-bottom:10px;"></div>
+
+    <div class="k">Infos</div>
+    <div class="v"><span id="dType"></span> <span style="opacity:.6;">•</span> <span id="dNum"></span></div>
+
+    <div class="k">Stats / Rôle</div>
+    <div id="dStats" class="stats" style="margin:8px 0 12px;"></div>
+
+    <div class="k">Texte</div>
+    <div id="dText" style="white-space:pre-wrap; line-height:1.5; margin-top:6px;"></div>
+  </div>
+</div>
+
+
+    <div class="footer">© 2026 Clash of Memories – The Card Game</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

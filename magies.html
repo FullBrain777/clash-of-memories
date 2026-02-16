@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clash of Memories – Magies</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="list" data-type="magie">
+  <div class="container">
+    <div class="nav">
+      <div class="brand">
+        <div class="title">Clash of Memories – The Card Game</div>
+        <div class="subtitle">Collection en ligne • ambiance auberge fantasy</div>
+      </div>
+      <div class="menu">
+        <a href="index.html">Accueil</a>
+        <a href="personnages.html">Personnages</a>
+        <a href="magies.html">Magies</a>
+        <a href="pieges.html">Pièges</a>
+      </div>
+    </div>
+
+    <div class="hero">
+      <h1>Magies</h1>
+      <p>Toutes les cartes de type Magie. Filtre par rareté et recherche par nom.</p>
+    </div>
+
+    
+<div class="panel">
+  <div class="filters">
+    <label>Recherche</label>
+    <input id="search" type="search" placeholder="Nom, sous-titre, numéro…" />
+    <label>Rareté</label>
+    <select id="rarete">
+      <option value="">Toutes</option>
+      <option value="commune">Commune</option>
+      <option value="rare">Rare</option>
+      <option value="tres_rare">Très rare</option>
+      <option value="epic">Epic</option>
+      <option value="legendaire">Légendaire</option>
+      <option value="secrete">Secrète</option>
+    </select>
+    <div style="margin-left:auto; font-weight:800" id="count"></div>
+  </div>
+</div>
+
+<div id="grid" class="grid"></div>
+
+
+    <div class="footer">© 2026 Clash of Memories – The Card Game</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
